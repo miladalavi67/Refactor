@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>IKCO.AfterSales.Web</RootNamespace>
+    <AssemblyName>IKCO.AfterSales.Web</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Volo.Abp.AspNetCore.Serilog" Version="8.1.0" />
+    <PackageReference Include="Volo.Abp.EntityFrameworkCore.SqlServer" Version="8.1.0" />
+    <PackageReference Include="Volo.Abp.Autofac" Version="8.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="HttpApi\IKCO.AfterSales.HttpApi.csproj" />
+    <ProjectReference Include="EntityFrameworkCore\IKCO.AfterSales.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+</Project>

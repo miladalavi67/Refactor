@@ -1,0 +1,34 @@
+# Build outputs
+**/bin/
+**/obj/
+**/*.dll
+**/*.exe
+**/*.pdb
+**/*.xml
+
+# Node.js
+client/node_modules/
+client/package-lock.json
+client/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# npm/pip
+pnpm-lock.yaml
+yarn.lock
